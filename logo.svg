@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="85.039px" height="170.078px" viewBox="0 0 85.039 170.078" enable-background="new 0 0 85.039 170.078"
+	 xml:space="preserve">
+<g id="Layer_x0020_1">
+	<g id="_304273600">
+		
+			<radialGradient id="SVGID_1_" cx="10731.6133" cy="-14236.9141" r="2080.4705" gradientTransform="matrix(0.0283 0 0 -0.0283 -247.7726 -322.0358)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0" style="stop-color:#E42485"/>
+			<stop  offset="0.6" style="stop-color:#AA1C5B"/>
+			<stop  offset="1" style="stop-color:#AA1C5B"/>
+		</radialGradient>
+		<path fill="url(#SVGID_1_)" d="M3.997,164.409h20.381v-82.29l56.721-0.028V4.989H3.997v159.393V164.409z M61.908,62.957H23.159
+			V24.208h38.749V62.957z M42.548,36.595c3.543,0,6.378,2.863,6.378,6.378c0,3.544-2.863,6.378-6.378,6.378
+			c-3.543,0-6.378-2.862-6.378-6.378C36.17,39.43,39.033,36.595,42.548,36.595z"/>
+		<path fill="#8B8256" d="M81.099,164.409v-49.606l-30.756-6.463h30.756l0,0V86.769l0,0h-50.74l0,0c0,16.525,0,33.052,0,49.606
+			h30.756v6.463H30.359l0,0l0,0v21.571l0,0H81.099z"/>
+	</g>
+</g>
+</svg>
